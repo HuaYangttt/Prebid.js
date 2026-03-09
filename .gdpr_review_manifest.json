@@ -1,0 +1,21 @@
+{
+  "base_commit": "142f0eac21fba952a33b22b6b920e91dbedbbde3",
+  "base_commit_sha": "a069331010df0dfd778c3cc35a0205b77b7316ff",
+  "branch": "code-review/a0693310-907c1c489c56",
+  "buggy_files": [
+    "modules/bliinkBidAdapter.js",
+    "test/spec/modules/bliinkBidAdapter_spec.js"
+  ],
+  "case_id": "907c1c489c56",
+  "code_base_b": "prebid/Prebid.js",
+  "schema_version": 2,
+  "target_files": [
+    "modules/bliinkBidAdapter.js",
+    "test/spec/modules/bliinkBidAdapter_spec.js",
+    "libraries/ortbConverter/processors/native.js",
+    "modules/codefuelBidAdapter.js",
+    "modules/smaatoBidAdapter.js",
+    "test/spec/modules/conversantAnalyticsAdapter_spec.js",
+    "test/spec/modules/unrulyBidAdapter_spec.js"
+  ]
+}
